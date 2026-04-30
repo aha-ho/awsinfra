@@ -5,14 +5,6 @@ terraform {
       version = "~> 5.0"
     }
   }
-
-  backend "s3" {
-    bucket         = "myapp-terraform-state-20260429-kya"
-    key            = "training/lab06/terraform.tfstate"
-    region         = "us-east-2"
-    encrypt        = true
-    dynamodb_table = "terraform-lock"
-  }
 }
 
 provider "aws" {
